@@ -40,6 +40,11 @@ import { useNavigate } from "react-router-dom";
 import img1 from "./Mobile/img/mobileviewpart1.png";
 import img2 from "./Mobile/img/mobileviewpart2.png";
 import img3 from "./Mobile/img/mobileviewpart3.png";
+
+
+
+
+
 import img6 from "./Mobile/img/mobileview.png";
 import FounderImg from "./Mobile/img/nagar.jpg";
 import MdImg from "./Mobile/img/Md.jpg";
@@ -374,11 +379,11 @@ export default function About() {
                   Get Started
                 </button>
               </div>
-              <div className="w-full md:w-12/12 order-1 md:order-2">
+              <div className="w-full md:w-12/12 self-end-safe  order-1 md:order-5">
                 <img
                   src={img4}
                   alt="Collaboration"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover self-auto"
                 />
               </div>
             </div>
